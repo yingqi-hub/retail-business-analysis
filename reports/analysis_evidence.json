@@ -1,0 +1,36 @@
+{
+  "kpis": {
+    "Total Sales": 2297200.8603,
+    "Total Profit": 286397.0217,
+    "Profit Margin": 0.12467217240315605,
+    "Total Orders": 5009,
+    "Total Quantity": "37873",
+    "Average Order Value": 458.61466566180883,
+    "Average Profit per Order": 57.17648666400479,
+    "Number of Customers": 793,
+    "Number of Products": 1862,
+    "Top Category": "Technology",
+    "Top Product": "Canon imageCLASS 2200 Advanced Copier",
+    "Top Region": "West",
+    "Loss-making Orders": 1022,
+    "Loss-making Products": 306
+  },
+  "best_subcategory": {
+    "sales": 149528.03,
+    "profit": 55617.8249,
+    "margin": 0.3719558460042575
+  },
+  "best_subcategory_name": "Copiers",
+  "worst_subcategory": {
+    "sales": 206965.532,
+    "profit": -17725.4811,
+    "margin": -0.08564460433923848
+  },
+  "worst_subcategory_name": "Tables",
+  "high_discount_margin": -0.7739784459343835,
+  "zero_discount_margin": 0.2950501922280281,
+  "top_customer": {
+    "sales": 25043.05,
+    "profit": -1980.7393
+  }
+}
